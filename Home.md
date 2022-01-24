@@ -18,8 +18,10 @@ See below screen-shots.
 LL drivers are used now, initial commit was using the HAL drivers but this was changed in IOC/Project Manager/Advanced Settings
 
 Package management in STM32Cube IDE    
+
 [[https://github.com/s-ciprian/RC_iBus/blob/main/Appl/Doc/IDE/IDE_ST_Packages.png|alt=IDE_Package_Management]]
 
 For Blue Pill board (micro-controller STM32F103xx) STMF1 package needs to be installed    
+
 [[https://github.com/s-ciprian/RC_iBus/blob/main/Appl/Doc/IDE/STM32CubeIDE-F1_SeriesPackage.png|alt=F1_Package_Vers]]
 
