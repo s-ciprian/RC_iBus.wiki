@@ -12,3 +12,10 @@ UART1 can be used to write the binary using STM32F103 integrated bootloader.
 SWD interface: connect SWDIO, SWCLK, VDD (3.3V), GND. nRST pin was also connected but probably not necessary.    
 [[https://github.com/s-ciprian/RC_iBus/blob/main/Appl/Doc/SWD_Pins.jpg|alt=DebugPins]]
 
+# Building the project
+STM32CubeIDE version 1.8.0 with support package for STM32F1 (v1.8.4) needs to be installed.    
+See below screen-shots.
+
+[[https://github.com/s-ciprian/RC_iBus/blob/main/Appl/Doc/IDE/IDE_ST_Packages.png|alt=IDE_Package_Management]]
+[[https://github.com/s-ciprian/RC_iBus/blob/main/Appl/Doc/IDE/STM32CubeIDE-F1_SeriesPackage.png|alt=F1_Package_Vers]]
+
